@@ -8,9 +8,13 @@ Used by postmarketOS (`firmware-xiaomi-marble` aport) and other mainline Linux d
 
 ## Contents
 
-* `marble/`: Device-specific signed firmware images (ADSP, SLPI, Modem, Adreno Zap shader, IPA firmware, amplifier profiles).
+* `marble/`: Device-specific signed firmware images (ADSP, CDSP, SLPI, Modem, Adreno Zap shader, IPA firmware, amplifier profiles).
 * `generic/`: Generic Qualcomm firmware (Adreno SQE/GMU, WCN6855 Wi-Fi ath11k board files and Bluetooth NVM, Iris VPU firmware).
 * `hexagonfs/`: Sensor registry and calibration data for `hexagonrpcd`.
+
+The ADSP (`adsp2.*`) set uses the Redmi Note 12 Turbo stock image. The CDSP
+(`cdsp.*`) set is also extracted from stock marble firmware. Signed firmware
+files are copied without modification.
 
 ---
 
